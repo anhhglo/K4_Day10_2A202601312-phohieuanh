@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-08-06T09:30:16.086273+00:00",
+  "seed": 42,
+  "input_rows": 58,
+  "output_rows": 49,
+  "operations": [
+    {
+      "type": "drop_latest_records",
+      "rows_affected": 12,
+      "paper_ids": [
+        "10.26634/javr.4.1.1477",
+        "10.26634/javr.4.1.1273",
+        "10.26634/javr.4.1.11309",
+        "10.26634/javr.4.1.1116",
+        "10.26634/javr.4.1.1115",
+        "10.22158/eltls.v8n3p21",
+        "10.26877/jipmat.v11i1.2279",
+        "10.11116/9789461667755",
+        "10.7256/2453-8922.2027.1.81187",
+        "10.61838/kman.jrmde.372",
+        "10.61838/kman.ijes.1520",
+        "10.61838/jtpll.381"
+      ],
+      "description": "Xoa 12 row moi nhat theo published (~20%)."
+    },
+    {
+      "type": "blank_summary",
+      "rows_affected": 7,
+      "paper_ids": [
+        "10.61838/jhrlp.268",
+        "10.51153/mf.v20.i2.709",
+        "10.30656/1intech.v11i2.11359",
+        "10.35429/johs.2026.13.32.2.1.9",
+        "10.35429/jhrt.2026.12.27.3.1.5",
+        "10.35429/jet.2026.10.21.3.1.6",
+        "10.1061/jupddm.upeng-5505"
+      ],
+      "description": "Set summary rong cho 7 row (~15%)."
+    },
+    {
+      "type": "inject_noise",
+      "rows_affected": 6,
+      "paper_ids": [
+        "10.61838/jhrlp.213",
+        "10.61838/jafci.485",
+        "10.5559/di.di.34.4.01",
+        "10.21462/jeltl.v10i3.1648",
+        "10.22363/2687-0088-46513",
+        "10.1061/jitse4.iseng-2984"
+      ],
+      "description": "Chen token rac vao giua summary cua 6 row (~15%)."
+    },
+    {
+      "type": "truncate_title",
+      "rows_affected": 7,
+      "paper_ids": [
+        "10.61838/jhrlp.268",
+        "10.32738/jeppm-2025-345",
+        "10.35429/jsem.2026.13.30.1.1.11",
+        "10.35429/johs.2026.13.32.2.1.9",
+        "10.22363/2687-0088-47921",
+        "10.14414/jbb.v15i01.5538",
+        "10.1061/jupddm.upeng-6194"
+      ],
+      "description": "Cat title con 12 ky tu cho 7 row."
+    },
+    {
+      "type": "stale_dates",
+      "rows_affected": 9,
+      "paper_ids": [
+        "10.61838/jtesd.399",
+        "10.54288/yotantsipanko.v5i2.57",
+        "10.35429/johs.2026.13.32.2.1.9",
+        "10.35429/jet.2026.10.21.3.1.6",
+        "10.32687/0869-866x-2026-34-3-723-729",
+        "10.32687/0869-866x-2026-34-2-285-290",
+        "10.22363/2312-8143-2026-27-1-70-80",
+        "10.1061/jupddm.upeng-6494",
+        "10.1061/jitse4.iseng-2984"
+      ],
+      "description": "Lui published 3 nam cho 9 row va cap nhat age_days."
+    },
+    {
+      "type": "duplicate_rows",
+      "rows_affected": 3,
+      "paper_ids": [
+        "10.15294/jvce.v11i2.45302",
+        "10.32687/0869-866x-2026-34-3-592-597",
+        "10.18860/cauchy.v11i2.42809"
+      ],
+      "description": "Nhan ban 3 row voi paper_id trung lap."
+    }
+  ]
+}

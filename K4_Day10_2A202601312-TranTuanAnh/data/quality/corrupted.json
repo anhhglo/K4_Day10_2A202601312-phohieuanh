@@ -1,0 +1,72 @@
+{
+  "report_name": "corrupted",
+  "generated_at": "2026-08-06T09:30:39.508740+00:00",
+  "total_rows": 49,
+  "checks": [
+    {
+      "check": "row_count_minimum",
+      "success": true,
+      "observed": 49,
+      "expected": ">= 10",
+      "details": "Dataset co 49 row (nguong toi thieu 10)."
+    },
+    {
+      "check": "paper_id_not_null",
+      "success": true,
+      "observed": 0,
+      "expected": "0 row co 'paper_id' rong/NaN",
+      "details": "0/49 row co 'paper_id' rong hoac NaN."
+    },
+    {
+      "check": "paper_id_unique",
+      "success": false,
+      "observed": 3,
+      "expected": "0 paper_id trung lap",
+      "details": "3 row co paper_id da xuat hien truoc do (tren tong 49 row)."
+    },
+    {
+      "check": "title_not_null",
+      "success": true,
+      "observed": 0,
+      "expected": "0 row co 'title' rong/NaN",
+      "details": "0/49 row co 'title' rong hoac NaN."
+    },
+    {
+      "check": "summary_not_empty",
+      "success": false,
+      "observed": 7,
+      "expected": "0 row co 'summary' rong/NaN",
+      "details": "7/49 row co 'summary' rong hoac NaN."
+    },
+    {
+      "check": "summary_min_length",
+      "success": false,
+      "observed": 7,
+      "expected": "moi summary_chars >= 80",
+      "details": "7/49 row co abstract ngan hon 80 ky tu; ngan nhat = 0."
+    },
+    {
+      "check": "text_for_embedding_not_empty",
+      "success": true,
+      "observed": 0,
+      "expected": "0 row co 'text_for_embedding' rong/NaN",
+      "details": "0/49 row co 'text_for_embedding' rong hoac NaN."
+    },
+    {
+      "check": "freshness_within_threshold",
+      "success": false,
+      "observed": 9,
+      "expected": "0 row co age_days > 180",
+      "details": "9/49 row cu hon 180 ngay; age_days lon nhat = 979. age_days am = ngay xuat ban tuong lai, van tinh la fresh."
+    }
+  ],
+  "passed_checks": 4,
+  "failed_checks": [
+    "paper_id_unique",
+    "summary_not_empty",
+    "summary_min_length",
+    "freshness_within_threshold"
+  ],
+  "success_rate": 0.5,
+  "success": false
+}
