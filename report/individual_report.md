@@ -6,12 +6,12 @@
 
 | Thông tin | Nội dung |
 | --- | --- |
-| Họ và tên | *(điền)* |
-| MSSV | *(điền)* |
+| Họ và tên | Phó Hiếu Anh |
+| MSSV | 2A202601312 |
 | Khóa/Lớp | K4 |
-| Tên nhóm | Solo |
+| Tên nhóm | Moon |
 | Vai trò chính | Owner toàn bộ pipeline — ingestion, cleaning, evaluation, observability, corruption/repair, orchestration |
-| Repository | https://github.com/anhhglo/K4_Day10_Data-Pipeline-Data-Observability |
+| Repository | https://github.com/anhhglo/K4_Day10_2A202601312-phohieuanh |
 | Ngày hoàn thành | 2026-08-06 |
 
 ## 2. Vai trò và phạm vi công việc

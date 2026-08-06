@@ -8,17 +8,20 @@
 | Thông tin | Nội dung |
 | --- | --- |
 | Khóa/Lớp | K4 |
-| Tên nhóm | Solo — một thành viên sở hữu toàn bộ khối |
-| Repository | https://github.com/anhhglo/K4_Day10_Data-Pipeline-Data-Observability |
+| Tên nhóm | moon |
+| Repository | https://github.com/anhhglo/K4_Day10_2A202601312-phohieuanh |
 | Ngày hoàn thành | 2026-08-06 |
 
 ### Thành viên và phân công
 
 > ⚠️ Điền Họ tên và MSSV trước khi nộp.
 
-| STT | Họ và tên | MSSV | Vai trò chính | Module/deliverable sở hữu |
+| STT | Họ và tên | MSSV | Vai trò chính | Module/deliverable |
 | --: | --- | --- | --- | --- |
-| 1 | *(điền)* | *(điền)* | Toàn bộ pipeline (solo owner) | `crossref.py`, `cleaning.py`, `corruption.py`, `testset.py`, `quality.py`, `reporting.py`, `phase1.py`, `corruption_flow.py`, `tests/test_contract.py`, `docs/schema_contract.md` |
+| 1 | Phó Hiếu Anh | 2A202601312 | vai trò 1 | `crossref.py`, `cleaning.py`, `corruption.py`, `testset.py`, `quality.py`, `reporting.py`, `phase1.py`, `corruption_flow.py`, `tests/test_contract.py`, `docs/schema_contract.md` |
+| 2 |  |  | vai trò 3 |  |
+| 3 |  |  | vai trò 4 |  |
+| 4 |  |  | vai trò 2 |  |
 
 Bài làm theo hình thức solo: một người sở hữu cả 7 khối trong bảng phân công của
 `report/README.md`. Để tránh việc các khối lệch schema của nhau, contract giữa các module
