@@ -1,7 +1,7 @@
 {
   "backend": "chroma",
   "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
-  "persist_path": "/home/anh2/VinUniCo/K4_Day10_Data-Pipeline-Data-Observability/data/chroma",
+  "persist_path": "E:\\aitc\\w2\\K4_Day10_Data-Pipeline-Data-Observability\\data\\chroma",
   "collection_name": "papers-repaired",
   "documents": [
     {

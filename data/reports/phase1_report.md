@@ -1,6 +1,6 @@
 # Phase 1 — Baseline Pipeline Report
 
-*Sinh tự động lúc 2026-08-06 08:24:47 UTC bởi `src/observability/reporting.py`.*
+*Sinh tự động lúc 2026-08-06 09:29:43 UTC bởi `src/observability/reporting.py`.*
 
 Report này chụp lại trạng thái baseline của pipeline: dữ liệu vào từ đâu, chất lượng dữ liệu sau cleaning ra sao, và pipeline RAG trả lời tốt đến mức nào. Mọi con số bên dưới đọc trực tiếp từ artifact JSON của lần chạy, không nhập tay.
 
@@ -22,7 +22,7 @@ Report này chụp lại trạng thái baseline của pipeline: dữ liệu vào
 | llm_model | gpt-4o-mini | Model LLM cụ thể. |
 | test_set_size | 12 | Số sample trong test set đánh giá. |
 
-> Source summary được sinh lúc `2026-08-06T08:24:47.864366+00:00`.
+> Source summary được sinh lúc `2026-08-06T09:29:43.293195+00:00`.
 
 ## 2. Evaluation metrics
 
@@ -43,7 +43,7 @@ Report này chụp lại trạng thái baseline của pipeline: dữ liệu vào
 | Trường | Giá trị |
 | --- | --- |
 | report_name | baseline |
-| generated_at | 2026-08-06T08:24:47.862732+00:00 |
+| generated_at | 2026-08-06T09:29:43.289196+00:00 |
 | total_rows | 58 |
 | passed_checks | 8 |
 | failed_checks | không có |

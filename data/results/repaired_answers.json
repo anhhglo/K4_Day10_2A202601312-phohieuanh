@@ -25,7 +25,7 @@
     "judge": {
       "score": 5,
       "correct": true,
-      "reasoning": "The model answer is identical to the reference answer, accurately capturing the main focus of the paper."
+      "reasoning": "The model answer is identical to the reference answer, accurately capturing the main focus of the paper on the Mind Reader Robot and its purpose."
     }
   },
   {

@@ -315,7 +315,7 @@
     "judge": {
       "score": 5,
       "correct": true,
-      "reasoning": "The model answer is identical to the reference answer, accurately describing the main focus of biclustering as a method that identifies local patterns across rows and columns of a data matrix."
+      "reasoning": "The model answer is identical to the reference answer, accurately capturing the main focus of biclustering as described."
     }
   },
   {

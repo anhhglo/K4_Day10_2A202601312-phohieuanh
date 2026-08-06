@@ -1,6 +1,6 @@
 # Corruption vs Repair — Comparison Report
 
-*Sinh tự động lúc 2026-08-06 08:25:38 UTC bởi `src/observability/reporting.py`.*
+*Sinh tự động lúc 2026-08-06 09:30:54 UTC bởi `src/observability/reporting.py`.*
 
 Thí nghiệm: lấy dataset baseline, cố tình làm hỏng theo 6 thao tác (`drop_latest_records`, `blank_summary`, `inject_noise`, `truncate_title`, `stale_dates`, `duplicate_rows`), đo lại metric và data quality, rồi **dựng lại dataset từ raw records** và đo lần ba. Cùng một test set được dùng cho cả ba lần, nên mọi chênh lệch đều quy về chất lượng dữ liệu.
 
