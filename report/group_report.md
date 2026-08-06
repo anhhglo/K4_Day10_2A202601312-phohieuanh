@@ -9,7 +9,7 @@
 | --- | --- |
 | Khóa/Lớp | K4 |
 | Tên nhóm | Moon |
-| Repository | https://github.com/anhhglo/K4_Day10_Data-Pipeline-Data-Observability |
+| Repository | https://github.com/anhhglo/K4_Day10_2A202601312-phohieuanh |
 | Ngày hoàn thành | 2026-08-06 |
 
 ### Thành viên và phân công
@@ -18,10 +18,10 @@
 
 | STT | Họ và tên | MSSV | Vai trò chính | Module/deliverable |
 | --: | --- | --- | --- | --- |
-| 1 | Phó Hiếu Anh | 01312 | Vai trò 1 |
-| 2 | Hoàng Trọng Đại | 01242 | Vai trò 3 |
-| 3 | Trần Tuấn Anh | 01086 | Vai trò 4 |
-| 4 | Nguyễn Xuân Đức | 01112 | Vai trò 2 | `crossref.py`, `cleaning.py`, `corruption.py`, `testset.py`, `quality.py`, `reporting.py`, `phase1.py`, `corruption_flow.py`, `tests/test_contract.py`, `docs/schema_contract.md` |
+| 1 | Phó Hiếu Anh | 2A202601312 | Vai trò 1 — Source owner | `crossref.py`, `cleaning.py`, `corruption.py`, `testset.py`, `quality.py`, `reporting.py`, `phase1.py`, `corruption_flow.py`, `tests/test_contract.py`, `docs/schema_contract.md` |
+| 2 | Nguyễn Xuân Đức | 2A202601112 | Vai trò 2 — Data model & evaluation-set owner | `cleaning.py`, `testset.py` |
+| 3 | Hoàng Trọng Đại | 2A202601242 | Vai trò 3 — Observability owner | `quality.py`, `reporting.py`, `tests/test_reporting.py` |
+| 4 | Trần Tuấn Anh | 2A202601086 | Vai trò 4 — Corruption & integration owner | `corruption.py`, `phase1.py`, `corruption_flow.py` |
 
 Bài làm theo hình thức solo: một người sở hữu cả 7 khối trong bảng phân công của
 `report/README.md`. Để tránh việc các khối lệch schema của nhau, contract giữa các module

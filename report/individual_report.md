@@ -7,9 +7,9 @@
 | Thông tin | Nội dung |
 | --- | --- |
 | Họ và tên | Phó Hiếu Anh |
-| MSSV | 01312 |
+| MSSV | 2A202601312 |
 | Khóa/Lớp | K4 |
-| Tên nhóm | moon |
+| Tên nhóm | Moon |
 | Vai trò chính | Owner toàn bộ pipeline — ingestion, cleaning, evaluation, observability, corruption/repair, orchestration |
 | Repository | https://github.com/anhhglo/K4_Day10_2A202601312-phohieuanh |
 | Ngày hoàn thành | 2026-08-06 |
