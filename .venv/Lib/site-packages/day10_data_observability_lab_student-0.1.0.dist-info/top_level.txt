@@ -1,0 +1,6 @@
+core
+evaluation
+ingestion
+observability
+pipelines
+retrieval
