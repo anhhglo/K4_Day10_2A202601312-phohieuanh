@@ -1,0 +1,67 @@
+{
+  "report_name": "baseline",
+  "generated_at": "2026-08-06T08:24:47.862732+00:00",
+  "total_rows": 58,
+  "checks": [
+    {
+      "check": "row_count_minimum",
+      "success": true,
+      "observed": 58,
+      "expected": ">= 10",
+      "details": "Dataset co 58 row (nguong toi thieu 10)."
+    },
+    {
+      "check": "paper_id_not_null",
+      "success": true,
+      "observed": 0,
+      "expected": "0 row co 'paper_id' rong/NaN",
+      "details": "0/58 row co 'paper_id' rong hoac NaN."
+    },
+    {
+      "check": "paper_id_unique",
+      "success": true,
+      "observed": 0,
+      "expected": "0 paper_id trung lap",
+      "details": "0 row co paper_id da xuat hien truoc do (tren tong 58 row)."
+    },
+    {
+      "check": "title_not_null",
+      "success": true,
+      "observed": 0,
+      "expected": "0 row co 'title' rong/NaN",
+      "details": "0/58 row co 'title' rong hoac NaN."
+    },
+    {
+      "check": "summary_not_empty",
+      "success": true,
+      "observed": 0,
+      "expected": "0 row co 'summary' rong/NaN",
+      "details": "0/58 row co 'summary' rong hoac NaN."
+    },
+    {
+      "check": "summary_min_length",
+      "success": true,
+      "observed": 0,
+      "expected": "moi summary_chars >= 80",
+      "details": "0/58 row co abstract ngan hon 80 ky tu; ngan nhat = 528."
+    },
+    {
+      "check": "text_for_embedding_not_empty",
+      "success": true,
+      "observed": 0,
+      "expected": "0 row co 'text_for_embedding' rong/NaN",
+      "details": "0/58 row co 'text_for_embedding' rong hoac NaN."
+    },
+    {
+      "check": "freshness_within_threshold",
+      "success": true,
+      "observed": 0,
+      "expected": "0 row co age_days > 180",
+      "details": "0/58 row cu hon 180 ngay; age_days lon nhat = -116. age_days am = ngay xuat ban tuong lai, van tinh la fresh."
+    }
+  ],
+  "passed_checks": 8,
+  "failed_checks": [],
+  "success_rate": 1.0,
+  "success": true
+}

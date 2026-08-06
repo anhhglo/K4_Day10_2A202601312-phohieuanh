@@ -247,3 +247,42 @@ Mục tiêu không chỉ là pipeline chạy xong, mà phải có bằng chứng
 - [ ] Chứng minh được before/corrupted/repaired bằng số liệu
 - [ ] Không có API key hoặc `.env` trong Git
 - [ ] Đã đối chiếu [Rubric.md](Rubric.md)
+
+## 9. Triển khai thực tế của bài nộp
+
+Phần này mô tả cách bài nộp trong repo được dựng và tái hiện.
+
+**Contract giữa các module:** [docs/schema_contract.md](docs/schema_contract.md) khoá chặt
+tên cột của cleaned dataframe, schema test set, tên từng data quality check và chữ ký hàm.
+Đọc file này trước khi sửa bất kỳ module nào.
+
+**Bộ test:** `tests/test_contract.py` gồm 20 test kiểm chứng contract trên chính raw snapshot
+trong `data/raw/` — không gọi mạng, không gọi LLM, chạy dưới 5 giây.
+
+```bash
+uv sync --python 3.12 --extra dev
+.venv/bin/python -m pytest tests -q
+```
+
+**Các biến môi trường điều khiển pipeline:**
+
+| Biến | Mặc định | Tác dụng |
+| --- | --- | --- |
+| `LLM_PROVIDER` / `LLM_MODEL` | `gemini` / `gemini-2.5-flash` | Bài nộp chạy bằng `openai` / `gpt-4o-mini`; đổi sang `ollama` + `qwen2.5:7b` để chạy offline mà không sửa code |
+| `MAX_RESULTS` | `60` | Số bản ghi yêu cầu từ Crossref |
+| `REFRESH_SOURCE` | tắt | Bật để crawl lại Crossref thay vì đọc snapshot trong `data/raw/` |
+| `REFRESH_TEST_SET` | tắt | Bật để sinh lại `data/eval/test_set.json` |
+| `RUN_RAGAS` | tắt | Bật pass Ragas (chậm hơn đáng kể) |
+
+**Thứ tự chạy:**
+
+```bash
+.venv/bin/python -m pytest tests -q
+.venv/bin/python script/run_phase1.py
+.venv/bin/python script/run_corruption_flow.py
+```
+
+**Báo cáo:** [report/group_report.md](report/group_report.md) và
+[report/individual_report.md](report/individual_report.md). Mọi số liệu trong hai báo cáo
+đọc từ artifact trong `data/`, đối chiếu được với `data/reports/phase1_report.md` và
+`data/reports/corruption_report.md`.

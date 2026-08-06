@@ -1,0 +1,110 @@
+[
+  {
+    "id": "q001",
+    "question_type": "summary",
+    "question": "What is the main focus of 'Mind Reader Robot: an Arduino-Based Game'?",
+    "ground_truth": "This paper presents the design and implementation of the Mind Reader Robot, an interactive Arduino-based game developed to make binary number concepts fun and engaging.",
+    "ground_truth_doc_ids": [
+      "10.26634/javr.4.1.1477"
+    ]
+  },
+  {
+    "id": "q002",
+    "question_type": "authors",
+    "question": "Who authored the paper 'Mind Reader Robot: an Arduino-Based Game'?",
+    "ground_truth": "sritmkiran",
+    "ground_truth_doc_ids": [
+      "10.26634/javr.4.1.1477"
+    ]
+  },
+  {
+    "id": "q003",
+    "question_type": "summary",
+    "question": "What is the main focus of 'Designing a Vocational Education Management Model in the Marginalized Areas of Tehran'?",
+    "ground_truth": "The present study aimed to design a vocational education management model for the marginalized areas of Tehran by identifying its causal conditions, contextual factors, intervening conditions, strategies, and consequences.",
+    "ground_truth_doc_ids": [
+      "10.61838/jtesd.399"
+    ]
+  },
+  {
+    "id": "q004",
+    "question_type": "date",
+    "question": "When was 'Designing a Vocational Education Management Model in the Marginalized Areas of Tehran' published on the record?",
+    "ground_truth": "2027-01-01",
+    "ground_truth_doc_ids": [
+      "10.61838/jtesd.399"
+    ]
+  },
+  {
+    "id": "q005",
+    "question_type": "summary",
+    "question": "What is the main focus of 'Modelo organizacional para la articulaci\u00f3n entre proyecci\u00f3n social y responsabilidad social universitaria en universidades p\u00fablicas peruanas.'?",
+    "ground_truth": "El estudio analiza la pertinencia t\u00e9cnica y normativa deimplementar una Direcci\u00f3n de Responsabilidad SocialUniversitaria (DRSU) en universidades p\u00fablicas peruanas, as\u00edcomo su posible articulaci\u00f3n o fusi\u00f3n con la actual Direcci\u00f3n deProyecci\u00f3n Social y Cultural (DPSC).",
+    "ground_truth_doc_ids": [
+      "10.54288/yotantsipanko.v5i2.57"
+    ]
+  },
+  {
+    "id": "q006",
+    "question_type": "authors",
+    "question": "Who authored the paper 'Modelo organizacional para la articulaci\u00f3n entre proyecci\u00f3n social y responsabilidad social universitaria en universidades p\u00fablicas peruanas.'?",
+    "ground_truth": "Sa\u00fal Mor\u00e1n Cusi",
+    "ground_truth_doc_ids": [
+      "10.54288/yotantsipanko.v5i2.57"
+    ]
+  },
+  {
+    "id": "q007",
+    "question_type": "summary",
+    "question": "What is the main focus of 'AN ANALYSIS OF FIGURATIVE LANGUAGE ON INSIDE OUT 2 MOVIE'?",
+    "ground_truth": "This research aimed to analyze the figurative language used in the animation movie Inside Out 2.",
+    "ground_truth_doc_ids": [
+      "10.26858/eliterate.v5i1.77303"
+    ]
+  },
+  {
+    "id": "q008",
+    "question_type": "date",
+    "question": "When was 'AN ANALYSIS OF FIGURATIVE LANGUAGE ON INSIDE OUT 2 MOVIE' published on the record?",
+    "ground_truth": "2026-12-29",
+    "ground_truth_doc_ids": [
+      "10.26858/eliterate.v5i1.77303"
+    ]
+  },
+  {
+    "id": "q009",
+    "question_type": "summary",
+    "question": "What is the main focus of 'Factors Influencing the Formation of Augmented Reality Systems'?",
+    "ground_truth": "This study identifies and analyzes the factors influencing the formation, functioning, usability, and efficiency of augmented reality (AR) systems.",
+    "ground_truth_doc_ids": [
+      "10.22363/2312-8143-2026-27-1-70-80"
+    ]
+  },
+  {
+    "id": "q010",
+    "question_type": "authors",
+    "question": "Who authored the paper 'Factors Influencing the Formation of Augmented Reality Systems'?",
+    "ground_truth": "Larisa V. Kruglova, Fafa K. Ceesay, Rokhaya Samb",
+    "ground_truth_doc_ids": [
+      "10.22363/2312-8143-2026-27-1-70-80"
+    ]
+  },
+  {
+    "id": "q011",
+    "question_type": "summary",
+    "question": "What is the main focus of 'Biclustering Performance of Iterative Signature Algorithm and Plaid Model after Imputation on Indonesian Macroeconomic Indicators'?",
+    "ground_truth": "Biclustering is a two-way clustering method that identifies local patterns simultaneously across rows and columns of a data matrix.",
+    "ground_truth_doc_ids": [
+      "10.18860/cauchy.v11i2.41933"
+    ]
+  },
+  {
+    "id": "q012",
+    "question_type": "date",
+    "question": "When was 'Biclustering Performance of Iterative Signature Algorithm and Plaid Model after Imputation on Indonesian Macroeconomic Indicators' published on the record?",
+    "ground_truth": "2026-11-30",
+    "ground_truth_doc_ids": [
+      "10.18860/cauchy.v11i2.41933"
+    ]
+  }
+]

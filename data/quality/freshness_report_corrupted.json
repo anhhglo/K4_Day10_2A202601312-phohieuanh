@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-08-06T08:34:37.722641+00:00",
+  "total_rows": 49,
+  "latest_published": "2027-01-01",
+  "oldest_published": "2023-12-01",
+  "max_age_days": 979,
+  "min_age_days": -148,
+  "median_age_days": -131,
+  "freshness_threshold_days": 180,
+  "stale_rows": 9,
+  "stale_ratio": 0.184,
+  "is_fresh": false,
+  "status": "stale"
+}

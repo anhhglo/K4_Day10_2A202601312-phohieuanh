@@ -1,0 +1,10 @@
+[
+  {
+    "question": "What is the main focus of 'Mind Reader Robot: an Arduino-Based Game'?",
+    "answer": "The main focus of the paper titled \"Mind Reader Robot: an Arduino-Based Game\" is the design and implementation of an interactive game that teaches binary number concepts in a fun and engaging way. The game utilizes four sliding switches as binary input bits, which correspond to combinations of 0s and 1s (values 1\u201315) mapped to a predefined list of 15 food items displayed on an SSD1306 OLED screen. It also includes a buzzer for audio confirmation. The project demonstrates key embedded systems concepts such as binary arithmetic, digital I/O, I2C protocol, and debounce handling, and has been positively received by undergraduate engineering and polytechnic students."
+  },
+  {
+    "question": "Who authored the paper 'Mind Reader Robot: an Arduino-Based Game'?",
+    "answer": "The paper titled \"Mind Reader Robot: an Arduino-Based Game\" was authored by sritmkiran."
+  }
+]
