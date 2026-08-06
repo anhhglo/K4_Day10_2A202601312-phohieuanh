@@ -1,0 +1,208 @@
+[
+  {
+    "paper_id": "10.26634/javr.4.1.1115",
+    "title": "AI-Enabled Force and Torque Control for Human Robot Interaction",
+    "summary": "Safe and intuitive human robot interaction (HRI) requires precise regulation of contact forces and torques while adapting to dynamic and uncertain human behavior. Traditional impedance and admittance control strategies rely on fixed parameters and accurate system modeling, which often limit their performance in unstructured or collaborative environments. This paper presents an AI-enabled force and torque control framework that integrates machine learning techniques with conventional control methods to enhance adaptability, compliance, and safety in physical human robot interaction. The proposed approach employs deep neural networks and reinforcement learning to learn human intent and interaction dynamics directly from multi-modal sensor data, including force torque sensors, joint encoders, and inertial measurements. By continuously adjusting control gains in real time, the system achieves stable interaction while minimizing excessive contact forces and undesired torques. Experimental evaluations conducted on a collaborative robotic platform demonstrate significant improvements over classical control schemes, including reduced interaction force peaks, smoother torque profiles, and improved task execution efficiency during cooperative manipulation tasks. The results indicate that AI-driven force and torque control can substantially improve robustness, adaptability, and user comfort in human robot collaboration, making it a promising solution for applications in rehabilitation robotics, assistive devices, and industrial cobots.",
+    "authors": [
+      "Vishal Khanna"
+    ],
+    "categories": [],
+    "primary_category": "unknown",
+    "published": "2028-06-15",
+    "updated": "2026-07-21",
+    "abs_url": "https://doi.org/10.26634/javr.4.1.1115",
+    "pdf_url": "",
+    "comment": "i-manager's Journal on Augmented &amp; Virtual Reality"
+  },
+  {
+    "paper_id": "10.26634/javr.4.1.1273",
+    "title": "The Rise of Augmented Reality in Teacher Education: a Bibliometric Analysis of Research",
+    "summary": "In the digital era, immersive learning media is increasingly popular in the educational sphere. The use of this media has fuelled research on digital learning, including the use of Augmented reality, which facilitates learning to be more real and immersive. This study aims to present data on the significance of bibliometric trends in Augmented Reality as immersive media in teacher education. The research method uses bibliometric analysis. Data analysis was carried out with the help of Biblioshiny and VOSviewer applications, with a total of 344 literatures processed from the Scopus database from 2007 to 2025.Three important insights into Augmented Reality (AR) research in teacher education are revealed by the bibliometric study. First, since 2007, the field has grown exponentially, with the United States, China, and Spain emerging as the top contributors. At the same time, nations like Saudi Arabia and Turkey are showing increasing engagement, demonstrating the worldwide relevance of AR. Second, there is a significant lack of research on teacher training and professional development, despite the fact that student-centered applications are extensively emphasized in the literature (as shown by high-frequency phrases like \"students\" and \"teaching\"). This suggests that this is an area that requires more investigation. Third, interdisciplinary tendencies are apparent, with strong ties between AR and game-based learning, STEM education, and language acquisition. However, co-occurrence analysis shows that there are still few direct connections to teacher education practices. Ultimately, even though AR has the potential to revolutionize education, more disciplinary applications and teacher-focused frameworks should be given priority in future studies to properly realize its effects in learning environments.",
+    "authors": [
+      "Swaraj Naik"
+    ],
+    "categories": [],
+    "primary_category": "unknown",
+    "published": "2028-06-15",
+    "updated": "2026-07-21",
+    "abs_url": "https://doi.org/10.26634/javr.4.1.1273",
+    "pdf_url": "",
+    "comment": "i-manager's Journal on Augmented &amp; Virtual Reality"
+  },
+  {
+    "paper_id": "10.26634/javr.4.1.11309",
+    "title": "ICARECS-2026 - VR NEURAL CLASSROOM",
+    "summary": "Abstract: The combination of artificial intelligence, natural language processing, and virtual reality is reshaping the educational environment by providing immersive and personalized learning experiences. Traditional methods of instruction usually rely on static, unchanging content and lack personalization and interaction. This study introduces the VR Neural Classroom, a new instructional tool that combines multiple technologies to create dynamic, interactive, and personalized learning environments. At the heart of this platform is an AI-driven virtual instructor that creates applicable 3D illustrations in a VR terrain by exercising natural language processing to comprehend pupil inquiries. Students can ask questions, investigate complex concepts, actively engage with the material, and receive prompt written and visual feedback. The technology personalizes learning routes for each learner by modifying course materials based on user engagement. The VR Neural Classroom promotes student engagement by motivating them to actively research rather than simply consume material, which enhances comprehension and retention. This document discusses the system's design and demonstrates the use of AI and NLP in Unity-based virtual reality scenarios. It also includes preliminary results from user research, which indicate better learning outcomes than conventional methods. The study ends by highlighting the platform's significant potential for widespread distant learning,lifelong learning, and the continuous adaptation of material across academic fields.",
+    "authors": [
+      "Dr.I karthiga"
+    ],
+    "categories": [],
+    "primary_category": "unknown",
+    "published": "2028-06-15",
+    "updated": "2026-07-24",
+    "abs_url": "https://doi.org/10.26634/javr.4.1.11309",
+    "pdf_url": "",
+    "comment": "i-manager's Journal on Augmented &amp; Virtual Reality"
+  },
+  {
+    "paper_id": "10.26634/javr.4.1.1477",
+    "title": "Mind Reader Robot: an Arduino-Based Game",
+    "summary": "This paper presents the design and implementation of the Mind Reader Robot, an interactive Arduino-based game developed to make binary number concepts fun and engaging. The system uses four sliding switches as binary input bits, mapping combinations of 0s and 1s (values 1–15) to a predefined list of 15 food items displayed on an SSD1306 OLED screen via I2C, with a buzzer for audio confirmation. The project demonstrates core embedded systems concepts—binary arithmetic, digital I/O, I2C protocol, and debounce handling—within a hands-on game format. The system was tested across all 15 valid switch combinations with nearly perfect accuracy and sub-200 ms response latency, and has been demonstrated to undergraduate engineering and polytechnic students with very positive response. The project was also exhibited at a technical exhibition with a human values variant, where it was awarded second prize.",
+    "authors": [
+      "sritmkiran"
+    ],
+    "categories": [],
+    "primary_category": "unknown",
+    "published": "2028-06-15",
+    "updated": "2026-07-21",
+    "abs_url": "https://doi.org/10.26634/javr.4.1.1477",
+    "pdf_url": "",
+    "comment": "i-manager's Journal on Augmented &amp; Virtual Reality"
+  },
+  {
+    "paper_id": "10.26634/javr.4.1.1116",
+    "title": "Edge AI in Wearable Devices",
+    "summary": "Wearable technologies have progressed from basic fitness trackers and digital watches into smart systems that can check vital signs, alert for anomalies, and transmit personalized health data. Existing cloud-native structures used by wearable technology face drawbacks, including delays in communication, reliance on reliable internet connections, privacy concerns, and toomuchenergyusage.EdgeArtificialIntelligence(EdgeAI),the layer of AI processing where the computational and intelligent capabilities are at the data source itself, offers a compelling alternative. If a sensor provides its data to an Edge AI-enabled wearabledevice,thedevicecanuseitsonboardcomputingtohelp integratethedataandascribemeaningaswellasprovideinsights. Thisuseof processingdatawithinthe wearabledevice,allowsfor actionable insights and decision making with little latency, and relieves the concern of sensitive user information traversing the internet.Recentadvancementsinlow-powerhardwaresuchasmicrocontrollersandAIaccelerators,inconjunctionwithoptimized machinelearningframeworkslikeTensorFlowLiteandTinyML, has opened the door to power highly efficient delivery of AI algorithms onsmaller-wearable devices.This allowsforagreater capabilityinmultipleareas,suchashealthcaremonitoring,fitness tracking, stress detection, and activity recognition. Furthermore, Edge AI enhances battery life, conserves bandwidth, and enables constant productivity even when not connected. The Edge AI movement is at the forefront of the next generation of wearables, allowing for a smooth integration of intelligence, mobility, and human design in response to the growing demands for smarter, moreprivate,andmoreefficienttechnology.",
+    "authors": [
+      "Prof.Anu Jyothy"
+    ],
+    "categories": [],
+    "primary_category": "unknown",
+    "published": "2028-06-15",
+    "updated": "2026-07-21",
+    "abs_url": "https://doi.org/10.26634/javr.4.1.1116",
+    "pdf_url": "",
+    "comment": "i-manager's Journal on Augmented &amp; Virtual Reality"
+  },
+  {
+    "paper_id": "10.22158/eltls.v8n3p21",
+    "title": "A Multimodal Discourse Analysis of Interpersonal Meaning in New-Type Farmers' Agricultural Promotion Short Videos on Douyin",
+    "summary": "This study selects 15 short videos published over the past year by new-type farmers (xin nong ren) on Douyin as research corpus. It adopts systemic functional grammar’s interpersonal meaning theory, visual grammar’s interactive meaning theory, and intersemiotic complementarity theory as analytical framework, using AntConc and ELAN multimodal video analysis software as research tools. This study employs both quantitative and qualitative methods to examine how agricultural promotion short videos construct interpersonal meaning through multimodal resources. The analysis focuses on three aspects, including verbal mode, visual mode, and their synergistic complementarity. According to the findings, in the verbal mode, declarative sentences account for the highest proportion in the mood system. Median-value and low-value modal expressions reach 92.8% in the modality system, which helps present information in a relative neutral and tentative manner and contributes to shaping a credible image of new-type farmers and maintaining audience trust. In the visual mode, demand image, medium close-up and medium shots, horizontal angle, and high-modality color expressions are commonly used. These visual choices effectively reduce the social distance between creators and audiences, support a more equal interpersonal relationship and encourage emotional engagement. In terms of intersemiotic complementarity between verbal and visual modes, attitudinal convergence, attitudinal divergence, and appellative reinforcement can all be observed. Among them, attitudinal convergence occurs most often, where verbal and visual elements work mutually to reinforce interpersonal meaning, improve coherence and optimize the audience’s viewing experience. This study enriches empirical research on multimodal discourse analysis in the context of agricultural promotion short videos, and provides implications for the interactive design and content production of such videos.",
+    "authors": [
+      "Yixin Chen"
+    ],
+    "categories": [],
+    "primary_category": "unknown",
+    "published": "2027-05-07",
+    "updated": "2026-05-07",
+    "abs_url": "https://doi.org/10.22158/eltls.v8n3p21",
+    "pdf_url": "https://www.scholink.org/ojs/index.php/eltls/article/viewFile/57573/13483",
+    "comment": "English Language Teaching and Linguistics Studies"
+  },
+  {
+    "paper_id": "10.26877/jipmat.v11i1.2279",
+    "title": "PENGARUH MODEL PEMBELAJARAN PROBLEM BASED LEARNING BERBANTUAN MEDIA GASINGKAR TERHADAP PEMAHAMAN KONSEP GARIS SINGGUNG LINGKARAN SISWA KELAS XI SMA PGRI 2 KAYEN",
+    "summary": "Pemahaman siswa terhadap ide-ide dasar adalah hasil yang diharapkan dari penyelidikan ini tentang kemanjuran paradigma instruksional Pembelajaran Berbasis Masalah (PBL) dengan penggunaan alat pedagogis. Pernyataan masalah riset ini adalah: 1. Apakah pendekatan pembelajaran Pembelajaran Berbasis Masalah berbantuan Media Gasingkar memengaruhi pemahaman siswa tentang gagasan garis singgung pada lingkaran? 2. Bagaimana model Pembelajaran Berbasis Masalah berbantuan media Gasingkar dibandingkan dengan paradigma pembelajaran Konvensional dalam hal pemahaman konsep? Tujuan penelitian: Berdasarkan tantangan yang diidentifikasi dan formulasinya, berikut ini adalah tujuan penelitian yang diantisipasi: 1. Menyadari bahwa pengertian garis singgung lingkaran dapat dipengaruhi oleh pendekatan pembelajaran Pembelajaran Berbasis Masalah yang dibantu oleh media Gasingkar. 2. Menyadari bahwa, dibandingkan dengan model pembelajaran Konvensional, model Pembelajaran Berbasis Masalah, dengan penggunaan media Gasingkar, meningkatkan pemahaman konseptual. Riset ini memakai pendekatan kuasi-eksperimental yang mencakup kelompok kontrol yang tidak setara. Jumlah siswa maksimum yang diikutsertakan dalam sampel riset ini adalah 32 dari kelas XI–F7 dan 31 dari kelas XI–F9. Temuan penelitian dikumpulkan. Dampak sejumlah 12,8% ditemukan oleh data penelitian pada pendekatan pembelajaran Problem Based Learning dengan penggunaan alat peraga. Temuan uji-T satu sisi kanan mendukung hasil ini, yaitu penerimaan dan penolakannya. Hal ini memperlihatkan bahwa metodologi Problem Based Learning, dengan bantuan bahan ajar, memiliki pengaruh terhadap pemahaman konseptual siswa kelas XI SMA PGRI 2 Kayen.",
+    "authors": [
+      "Cikal Wulandari Kristi",
+      "Widya Kusumaningsih",
+      "Rizky Esti Utami"
+    ],
+    "categories": [],
+    "primary_category": "unknown",
+    "published": "2027-04-27",
+    "updated": "2026-04-29",
+    "abs_url": "https://doi.org/10.26877/jipmat.v11i1.2279",
+    "pdf_url": "https://journal2.upgris.ac.id/index.php/jipmat/article/download/2279/1493",
+    "comment": "JIPMat"
+  },
+  {
+    "paper_id": "10.11116/9789461667755",
+    "title": "The Kalashnikov Generation",
+    "summary": "Written in a vivid, direct style, The Kalashnikov Generation takes us into the heart of the Democratic Republic of the Congo, amid the hills and forests of Kivu and Ituri, where thousands of young people and children fight with Kalashnikovs in the many militias and armies that have fueled a war of staggering complexity and brutality for three decades. Exceptionally rich in strategic minerals, the Congo has long been the focus of regional and international ambitions. Rwanda continues to stoke rebellions in the east, while the government in Kinshasa and the national army struggle to assert sovereignty. This book enters the lives of young combatants to explore their world, their motivations, and the meaning of their experience. Both actors and victims, they stand at the center of a conflict that has claimed millions of lives.",
+    "authors": [
+      "Luca Jourdan"
+    ],
+    "categories": [],
+    "primary_category": "unknown",
+    "published": "2027-03-01",
+    "updated": "2026-07-22",
+    "abs_url": "https://doi.org/10.11116/9789461667755",
+    "pdf_url": "",
+    "comment": ""
+  },
+  {
+    "paper_id": "10.61838/jhrlp.268",
+    "title": "The Effects of Domestic Policies of Governments Before and After the Revolution in Alignment with the Command Economy Model",
+    "summary": "This article examines the historical trajectory of state intervention in Iran’s economy from the Qajar period to the post-Islamic Revolution era within the framework of the command economy model and political economy analysis. The central objective is to evaluate how state-centered economic policies shaped institutional development, market structures, and economic performance across different political regimes. Using a descriptive–analytical method and library-based research, the study compares the economic roles of successive governments—including the Qajar state, the Pahlavi regimes, and post-revolutionary administrations—by analyzing patterns of ownership, regulation, development policy, and state–market relations. Findings indicate that despite major political transformations, continuity in directive economic governance remained a dominant feature of Iran’s economic structure. During the Qajar era, weak institutions, fiscal inefficiency, and patrimonial governance limited capital accumulation and economic modernization. The Pahlavi period introduced modernization and industrialization but strengthened centralized state control over markets and social groups. After the Revolution, ideological debates over property, justice, and economic management ultimately reinforced a large state presence, particularly under wartime conditions and rentier economic structures. Later reformist and liberalization efforts sought to rebalance relations between state and market but faced structural constraints, institutional weaknesses, and persistent monopolistic arrangements. The study concludes that economic underperformance in Iran is less a consequence of state presence itself than of inadequate institutional design, weak regulatory frameworks, and limited competitive environments. Sustainable development requires a developmental, law-based, and accountable state capable of fostering competitive markets, strengthening private-sector capacity, and reducing rent-seeking behavior through institutional reform.",
+    "authors": [
+      "Shahram Mohammadi",
+      "Hasan Eivazzadeh",
+      "Malek Zolghadr"
+    ],
+    "categories": [],
+    "primary_category": "unknown",
+    "published": "2027-01-01",
+    "updated": "2026-08-03",
+    "abs_url": "https://doi.org/10.61838/jhrlp.268",
+    "pdf_url": "",
+    "comment": "Journal of Historical Research, Law and Policy"
+  },
+  {
+    "paper_id": "10.61838/jtpll.381",
+    "title": "Examining the Contexts of Personal Writing with Emphasis on the Two Collections Roozha and Roozha dar Rah",
+    "summary": "Anything that a writer produces concerning their interests, beliefs, experiences, emotions, and the ups and downs of their life in various forms can be classified under the broad concept of personal writing. Due to its reliance on the author's “I,” it is regarded as one of the most significant subjects within lyric literature. The term personal writing may be considered the closest translation of the word autobiography. However, a key distinction between personal writing and autobiography lies in the broader scope of personal writing, which is not limited to biographical information. Rather, it encompasses a variety of genres and forms, ranging from a brief note to an extensive personal narrative. In contemporary Iranian literature, personal writing has undergone numerous transformations over the past century, sometimes under the influence of Western literature. It has appeared in diverse forms such as autobiographies, diaries, and letters. Nevertheless, the form and inclination toward personal writing during the last two decades have brought about a new revolution in this genre. This shift and growing tendency are rooted in the underlying contexts of personal writing as well as changes in the social and cultural norms of society. This study was conducted using a descriptive-analytical method. By examining the works of Mohammad-Ali Eslami Nodoushan and Shahrokh Meskoub, who are regarded as pioneers of personal writing in contemporary Persian literature, and focusing specifically on the two works Roozha and Roozha dar Rah as prominent examples of personal writing, three principal contexts were identified: experience, the desire for immortality, and healing. These three components not only provide the foundation for the composition of the selected works examined in this study but, due to their breadth, depth, and functionality, can also serve as a framework and contextual basis for any self-centered text.",
+    "authors": [
+      "Akbar Shayanseresht",
+      "Negarsadat Masoumzadeh",
+      "Seyyed Mehdi Rahimi"
+    ],
+    "categories": [],
+    "primary_category": "unknown",
+    "published": "2027-01-01",
+    "updated": "2026-06-29",
+    "abs_url": "https://doi.org/10.61838/jtpll.381",
+    "pdf_url": "",
+    "comment": "Treasury of Persian Language and Literature"
+  },
+  {
+    "paper_id": "10.32738/jeppm-2025-345",
+    "title": "Knowledge-Enhanced Semantic Reasoning Model for Implicit Sentiment Recognition",
+    "summary": "Existing methods for implicit sentiment identification in think tank documents face limitations in deep semantic understanding, including insufficient integration of domain knowledge and difficulty in modeling sentiment evolution in long texts. This study proposes an implicit sentiment recognition model that combines knowledge enhancement with semantic reasoning. The model builds a foundation for deep semantic understanding through a bidirectional encoder and enhances the modeling of implicit sentiment dependencies in text by combining the graph convolutional network’s graph-structured reasoning mechanism. In metric tests, the model achieves 95.92% accuracy in implicit sentiment classification with 97.58% domain adaptability. The model also demonstrates strong performance in long-document sentiment modeling (96.87% accuracy) and cross-domain consistency (0.971). Based on the experimental evaluation, the model developed in this paper achieves superior performance compared with existing approaches in testing, while alleviating the limitations of implicit sentiment extraction and biases in domain-specific term comprehension observed in current methods, thereby offering valuable support for in-depth semantic analysis and decision-making in think tank documents.",
+    "authors": [
+      "Yuhui Sun",
+      "Feng Tian"
+    ],
+    "categories": [],
+    "primary_category": "unknown",
+    "published": "2027-01-01",
+    "updated": "2026-07-12",
+    "abs_url": "https://doi.org/10.32738/jeppm-2025-345",
+    "pdf_url": "",
+    "comment": "Journal of Engineering, Project, and Production Management"
+  },
+  {
+    "paper_id": "10.61838/jafci.485",
+    "title": "Design and Evaluation of a Hybrid Natural Language Processing and Machine Learning Model for Economic News Sentiment Analysis to Predict Price Fluctuations in the Iran Mercantile Exchange",
+    "summary": "This study aimed to design and evaluate a hybrid Persian natural language processing and machine learning model for extracting economic news sentiment and predicting steel price fluctuations in the Iran Mercantile Exchange. This applied-developmental study employed a descriptive-analytical design based on secondary textual and time-series data. The dataset included 45,836 economic, industrial, and financial news articles published between January 2019 and January 2026 and 1,486 synchronized daily observations of steel billet and sheet transactions. A fine-tuned ParsBERT model classified news as positive, negative, or neutral, and a daily sentiment index was calculated using source credibility, publication timing, and news intensity. Numerical variables included closing prices, trading volume, supply, demand, the informal exchange rate, the global iron ore price, and technical indicators. Random Forest, LSTM, XGBoost, ParsBERT-LSTM, and ParsBERT-XGBoost were compared using walk-forward validation. ParsBERT achieved a sentiment-classification accuracy of 89.4% and an F1 score of 0.887. Granger causality analysis showed that the two-business-day lag of news sentiment significantly predicted price returns, with F = 8.75 and p = 0.003. ParsBERT-XGBoost produced the best performance, with an RMSE of 710 and an MAE of 520 Iranian rials per kilogram. Compared with numerical XGBoost, the hybrid model reduced RMSE by 27.6%. It also achieved a directional accuracy of 72.6%, a win rate of 67.4%, a Sharpe ratio of 1.76, and a maximum drawdown of 9.2%. The informal exchange rate, news sentiment index, and global iron ore price were the most influential predictors. Integrating Persian news embeddings with fundamental, transactional, and technical variables through the ParsBERT-XGBoost architecture improved forecasting accuracy and risk-adjusted performance and may provide an effective decision-support and early-warning tool for the Iran Mercantile Exchange.",
+    "authors": [
+      "Amin Jamali",
+      "Hamid Reza Jamali"
+    ],
+    "categories": [],
+    "primary_category": "unknown",
+    "published": "2027-01-01",
+    "updated": "2026-07-30",
+    "abs_url": "https://doi.org/10.61838/jafci.485",
+    "pdf_url": "",
+    "comment": "Accounting, Finance and Computational Intelligence"
+  },
+  {
+    "paper_id": "10.61838/kman.jrmde.372",
+    "title": "Designing a Crowdfunding Investment Marketing Model for Enhancing Sustainable Urban Revenues: A Case Study of Tehran Municipality",
+    "summary": "This study aimed to design and validate a crowdfunding investment marketing model for enhancing sustainable urban revenues in Tehran Municipality, with emphasis on the role of innovation drivers. This applied study was conducted using a mixed-methods exploratory–confirmatory design. In the qualitative phase, the Delphi technique was used to identify and validate the main dimensions and indicators of the model based on the opinions of 15 experts in urban management, municipal finance, innovation, investment, and crowdfunding. In the quantitative phase, a structured questionnaire was administered to 250 managers and senior experts of Tehran Municipality who were involved in financial, investment, planning, innovation, and public participation domains. Data were analyzed using exploratory factor analysis, confirmatory factor analysis, reliability testing, and structural equation modeling through SPSS and SmartPLS/AMOS. Inferential findings confirmed the adequacy of the measurement model. The KMO values for innovation in urban management, crowdfunding investment marketing, and sustainable urban revenue were 0.874, 0.884, and 0.893, respectively, and Bartlett’s tests were significant at p &lt; 0.001. The extracted factors explained 57.45% of the variance in innovation, 68.30% of the variance in crowdfunding investment marketing, and 72.63% of the variance in sustainable urban revenue. Reliability was also confirmed, with Cronbach’s alpha coefficients of 0.907, 0.931, and 0.923, respectively. Structural equation modeling showed that innovation drivers had a positive and significant effect on crowdfunding investment marketing (β = 0.78, t = 8.45). Crowdfunding investment marketing significantly affected sustainable urban revenue (β = 0.65, t = 6.12). The direct effect of innovation drivers on sustainable urban revenue was also significant (β = 0.32, t = 3.11), and the indirect effect through crowdfunding investment marketing was confirmed (β = 0.51, t = 5.88). The results indicate that innovation drivers provide the institutional, technological, and organizational foundation for effective crowdfunding investment marketing, while crowdfunding marketing functions as a strategic mechanism for converting citizen trust and participation into sustainable municipal revenues.",
+    "authors": [
+      "Abolghasem  Yousef Soltanieh",
+      "Mahmoud Ahmadi Sharif",
+      "Arezo  Ahmadi Danyali",
+      "Nader Gharibnavaz"
+    ],
+    "categories": [],
+    "primary_category": "unknown",
+    "published": "2027-01-01",
+    "updated": "2026-07-30",
+    "abs_url": "https://doi.org/10.61838/kman.jrmde.372",
+    "pdf_url": "",
+    "comment": "Journal of Resource Management and Decision Engineering"
+  }
+]
